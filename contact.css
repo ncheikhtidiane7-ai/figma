@@ -1,0 +1,159 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", system-ui, sans-serif; -webkit-font-smoothing:antialiased;
+}
+
+/* Header */
+header {
+  background-color: #f5f5f5;
+  display: flex;
+  align-items: center;   /* Logo + menu bien centrés verticalement */
+  padding: 15px 50px;
+  gap: 40px;             /* espace entre logo et le menu */
+}
+
+header .logo img {
+  height: 50px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #000;
+    position: relative;
+}
+
+header nav ul li a.active{
+    border-bottom: 6px solid #e05a4b;
+    padding-bottom: 10px;
+    border-radius: 5px;
+}
+
+
+/* Bandeau rouge */
+.banner {
+  background-color: #d62828;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.banner h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.banner .btn {
+  display: inline-block;
+  padding: 15px 35px;
+  background-color: #000;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.banner .btn:hover {
+  background-color: #333;
+}
+
+/* Section Adresses */
+.adresses {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: white;
+}
+
+.adresses h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.adresses-container {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap; /* pour que ça passe bien sur mobile */
+}
+
+.adresse {
+  max-width: 250px;
+  text-align: left;
+}
+
+.adresse h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.adresse p {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+
+
+/* Section Contact */
+.contact {
+  text-align: center;
+  margin: 60px auto;
+  padding: 40px 20px;
+  max-width: 800px;
+}
+
+.contact h2 {
+  font-family: "Oswald", sans-serif;
+  font-size: 18px;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 20px;
+  display: inline-block;
+  border-bottom: 2px solid #d62828; /* Soulignement rouge */
+  padding-bottom: 5px;
+}
+
+.contact p {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.contact a {
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background-color: #000;
+  padding: 40px 0;
+  text-align: right;
+}
+
+.footer-icons a {
+  color: #fff;
+  font-size: 24px;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+.footer-icons a:hover {
+  color: #d62828; /* rouge au survol */
+}
